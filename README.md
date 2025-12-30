@@ -3,7 +3,7 @@
 
 <p align="center">
 I build clean, user-focused applications using modern web technologies.<br />
-Final-year BCIS student seeking a graduate or junior developer role.
+BCIS graduate seeking a graduate or junior software developer role.
 </p>
 
 ---
