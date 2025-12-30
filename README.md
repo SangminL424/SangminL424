@@ -52,7 +52,7 @@ Cross-platform mobile application focusing on clean UI and local persistence.
 - State management and input handling
 - Local data storage using AsyncStorage
 
-🔗 Repository: *(add link when ready)*
+🔗 Repository: *https://github.com/junghyun2000/FitXcel*
 
 ---
 
